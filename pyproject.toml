@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "aqxlogistics"
-version = "1.1.1"
+version = "1.1.2"
 description = "Official Python SDK and CLI tool for AQX Logistics (aqxlogistics.com): US-to-23-country air freight quotes, batch pricing, multi-box consolidation calculator, Streamable-HTTP MCP client, and 17TRACK #10154 tracking."
 readme = "README.md"
 requires-python = ">=3.9"
