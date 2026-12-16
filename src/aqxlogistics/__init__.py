@@ -2,5 +2,5 @@
 
 from .client import AQXAPIError, AQXClient
 
-__version__ = "1.1.1"
+__version__ = "1.1.2"
 __all__ = ["AQXClient", "AQXAPIError", "__version__"]
