@@ -36,6 +36,12 @@ def build_parser() -> argparse.ArgumentParser:
     p_t.add_argument("waybill", help="AQX Waybill number (e.g. HF-12345678)")
     p_t.add_argument("--json", action="store_true", dest="sub_json", help="Emit raw JSON")
 
+    p_s = sub.add_parser("store", help="Search AQX Store (/shop) & OEM Auto Garage (/shop/garage) catalog")
+    p_s.add_argument("-q", "--query", default="", help="Search keyword, brand, or OEM part number")
+    p_s.add_argument("-s", "--segment", default="ALL", choices=["ALL", "US_RETAIL", "OEM_PARTS"], help="Catalog segment")
+    p_s.add_argument("-l", "--limit", type=int, default=12, help="Maximum items (1-52)")
+    p_s.add_argument("--json", action="store_true", dest="sub_json", help="Emit raw JSON")
+
     return parser
 
 
@@ -78,6 +84,11 @@ def main(argv: Optional[List[str]] = None) -> int:
 
         if args.command == "track":
             res = client.tracking_info(args.waybill)
+            print(json.dumps(res, indent=2))
+            return 0
+
+        if args.command == "store":
+            res = client.search_store(query=args.query, segment=args.segment, limit=args.limit)
             print(json.dumps(res, indent=2))
             return 0
     except AQXAPIError as exc:
