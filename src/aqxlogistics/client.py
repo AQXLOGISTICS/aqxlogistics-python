@@ -43,7 +43,7 @@ class AQXClient:
         data = json.dumps(body).encode("utf-8") if body is not None else None
         headers = {
             "Accept": "application/json",
-            "User-Agent": "aqxlogistics-python/1.1.0 (+https://aqxlogistics.com/developers)",
+            "User-Agent": "aqxlogistics-python/1.1.4 (+https://aqxlogistics.com/developers)",
         }
         if data is not None:
             headers["Content-Type"] = "application/json"
@@ -106,6 +106,18 @@ class AQXClient:
                 "method": "tools/call",
                 "params": {"name": tool_name, "arguments": arguments},
             },
+        )
+
+    def search_store(
+        self,
+        query: str = "",
+        segment: str = "ALL",
+        limit: int = 12,
+    ) -> Dict[str, Any]:
+        """Search AQX Store (/shop) & Auto Garage (/shop/garage) catalog via MCP Tool #5 search_aqx_store."""
+        return self.mcp_call(
+            "search_aqx_store",
+            {"query": query.strip(), "segment": segment.strip().upper() or "ALL", "limit": max(1, min(52, int(limit)))},
         )
 
     @staticmethod
