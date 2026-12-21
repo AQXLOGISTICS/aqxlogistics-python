@@ -39,7 +39,7 @@ def build_parser() -> argparse.ArgumentParser:
     p_s = sub.add_parser("store", help="Search AQX Store (/shop) & OEM Auto Garage (/shop/garage) catalog")
     p_s.add_argument("-q", "--query", default="", help="Search keyword, brand, or OEM part number")
     p_s.add_argument("-s", "--segment", default="ALL", choices=["ALL", "US_RETAIL", "OEM_PARTS"], help="Catalog segment")
-    p_s.add_argument("-l", "--limit", type=int, default=12, help="Maximum items (1-52)")
+    p_s.add_argument("-l", "--limit", type=int, default=12, help="Maximum items (1-62)")
     p_s.add_argument("--json", action="store_true", dest="sub_json", help="Emit raw JSON")
 
     return parser
