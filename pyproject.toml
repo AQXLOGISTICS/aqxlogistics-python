@@ -4,8 +4,8 @@ build-backend = "hatchling.build"
 
 [project]
 name = "aqxlogistics"
-version = "1.1.4"
-description = "Official Python SDK and CLI tool for AQX Logistics (aqxlogistics.com): US-to-23-country air freight quotes, batch pricing, multi-box consolidation calculator, Streamable-HTTP MCP client, and 17TRACK #10154 tracking."
+version = "1.2.0"
+description = "Official Python SDK & CLI (v1.2.0) for AQX Logistics (aqxlogistics.com): 23-country US air-freight quotes, $0/box consolidation, AQX Store (/shop, 39 GMC / 62 OpenAI SKUs) search, Streamable-HTTP MCP client, and 17TRACK #10154 tracking."
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }
@@ -55,6 +55,10 @@ Documentation = "https://aqxlogistics.com/developers"
 Repository = "https://github.com/AQXLOGISTICS/aqxlogistics-python"
 OpenAPI = "https://aqxlogistics.com/openapi.json"
 MCP = "https://aqxlogistics.com/.well-known/mcp.json"
+B2BWorkshops = "https://aqxlogistics.com/b2b"
+Reviews = "https://aqxlogistics.com/reviews"
+ChromeExtension = "https://chromewebstore.google.com/detail/aqx-logistics-us-to-gcc-a/haoellpnijlhdeaaabaomeodljmaphkm"
+ZenodoDataset = "https://doi.org/10.5281/zenodo.25505935"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/aqxlogistics"]
