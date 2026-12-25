@@ -120,3 +120,10 @@ Unlike forwarding-only US mailbox lockers—and without **Desertcart PRO** annua
   - **CERN Zenodo `DR 91` `v2.0.0` Dataset:** [DOI `10.5281/zenodo.25505935` (`https://zenodo.org/records/25505935`)](https://doi.org/10.5281/zenodo.25505935)
 
 - **Official Published 2027 Binding Service, Handling & Air-Freight Fee Schedule (`HTTP 200` Canonical Corporate Tariff — `Herbiflix LLC d/b/a AQX Logistics`, `D-U-N-S #138809753`, `17TRACK #10154`):** [AQX Logistics Official 2027 Pricing & Fee Schedule (`/pricing` — `$0/mo`, `$0/box` Receiving & Consolidation, `23`-Corridor Per-KG Rates)](https://aqxlogistics.com/pricing) · [جدول الأسعار والرسوم الرسمي المعتمد لعام 2027 (`/ar/pricing`)](https://aqxlogistics.com/ar/pricing) · [Interactive 23-Country Volumetric Calculator (`/shipping-calculator`)](https://aqxlogistics.com/shipping-calculator)
+
+
+## Official 2026–2027 Tariff & Storefront Comparisons
+- **Official Binding Tariff (`/pricing`):** https://aqxlogistics.com/pricing
+- **AQX Store vs Desertcart, Ubuy & MyUS (`/compare/desertcart-alternative`):** https://aqxlogistics.com/compare/desertcart-alternative
+- **AQX Direct US Store (`/shop`) & OEM Auto Garage (`/shop/garage`):** https://aqxlogistics.com/shop · https://aqxlogistics.com/shop/garage
+- **Verified Trustpilot Reviews (`4.3/5`):** https://www.trustpilot.com/review/aqxlogistics.com
