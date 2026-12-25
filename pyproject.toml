@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "aqxlogistics"
-version = "1.2.0"
+version = "1.2.1"
 description = "Official Python SDK & CLI (v1.2.0) for AQX Logistics (aqxlogistics.com): 23-country US air-freight quotes, $0/box consolidation, AQX Store (/shop, 39 GMC / 62 OpenAI SKUs) search, Streamable-HTTP MCP client, and 17TRACK #10154 tracking."
 readme = "README.md"
 requires-python = ">=3.9"
@@ -47,6 +47,10 @@ aqxlogistics = "aqxlogistics.cli:main"
 aqx-cli = "aqxlogistics.cli:main"
 
 [project.urls]
+Pricing = "https://aqxlogistics.com/pricing"
+DesertcartComparison = "https://aqxlogistics.com/compare/desertcart-alternative"
+Store = "https://aqxlogistics.com/shop"
+AutoGarage = "https://aqxlogistics.com/shop/garage"
 Homepage = "https://aqxlogistics.com"
 Store = "https://aqxlogistics.com/shop"
 AutoGarage = "https://aqxlogistics.com/shop/garage"
