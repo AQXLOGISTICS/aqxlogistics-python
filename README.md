@@ -64,7 +64,7 @@ print(items)
 
 ## Verified 2027 Commercial Air-Freight Tiers (`8.0+ kg`, `$0` Multi-Box Consolidation)
 
-| Region / Corridor | `8.0+ kg` Express Tier | Standard `< 8.0 kg` (`$31.00` min) | Transit SLA |
+| Region / Corridor | `8.0+ kg` Express Tier | Standard `< 8.0 kg` (`$31–$55` corridor starter min) | Transit SLA |
 | :--- | :--- | :--- | :--- |
 | **GCC, United Kingdom & Hong Kong** (`SA, AE, KW, QA, BH, OM, GB, HK`) | **`$8.50 / kg`** | `$15.50 / kg` | 2–5 business days |
 | **European Union** (`DE, FR, ES, NL, SE, PT`) | **`$9.00 / kg`** | `$15.50 / kg` | 2–4 business days |
